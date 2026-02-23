@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --color-harmony-dark: #1a3c34;
+  --color-harmony-light: #88b04b;
+  --color-harmony-cream: #fdfcf8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-harmony-cream text-harmony-dark font-sans;
+  }
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-md border-b border-harmony-dark/5;
+}
+
+.btn-primary {
+  @apply bg-harmony-dark text-white px-8 py-3 rounded-full font-medium transition-all duration-300 hover:bg-harmony-light hover:shadow-lg active:scale-95;
+}
+
+.btn-secondary {
+  @apply border-2 border-harmony-dark text-harmony-dark px-8 py-3 rounded-full font-medium transition-all duration-300 hover:bg-harmony-dark hover:text-white active:scale-95;
+}
+
+.section-padding {
+  @apply py-20 px-6 md:px-12 lg:px-24;
+}
+
+.heading-lg {
+  @apply text-4xl md:text-5xl lg:text-6xl font-bold leading-tight;
+}
+
+.heading-md {
+  @apply text-3xl md:text-4xl font-semibold;
+}
